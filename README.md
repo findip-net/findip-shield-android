@@ -4,7 +4,7 @@
 
 A verdict on each sensitive action in your app: signups, logins, password
 resets, checkouts. [FindIP Shield](https://www.findip.net/shield) scores the
-network behind the request (VPN, proxy, Tor, hosting, known-malicious) and
+network behind the request (VPN, proxy, Tor, known-malicious) and
 recommends `ALLOW`, `MONITOR`, `CHALLENGE` or `BLOCK`. Your backend confirms
 the verdict before it acts.
 
